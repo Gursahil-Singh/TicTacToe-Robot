@@ -1,0 +1,28 @@
+# Compiled
+*.class
+*.jar
+*.war
+*.ear
+bin/
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+*.launch
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editor
+.idea/
+.DS_Store
+*.suo
+*.sw?
+
+# OS
+Thumbs.db
